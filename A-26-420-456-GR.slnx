@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="cours1/cours1.csproj" />
+  <Project Path="Cours10/Cours10.csproj" Id="d347debf-4d20-435d-9fb1-a6746b659df6" />
+  <Project Path="Cours11/Cours11.csproj" Id="db283dc8-9edb-408d-87f9-2e77ee54ff1e" />
   <Project Path="cours2/cours2.csproj" />
   <Project Path="cours3/cours3.csproj" />
   <Project Path="cours4/cours4.csproj" />
@@ -7,4 +9,5 @@
   <Project Path="cours6/cours6.csproj" Id="91bb14db-e01b-470c-aa18-5dde78313581" />
   <Project Path="cours7/cours7.csproj" Id="8cfd3654-6a29-4271-8735-5620acfb175a" />
   <Project Path="Cours7_ExemplesRepository/Repository.csproj" />
+  <Project Path="Cours9/Cours9.csproj" Id="50ac5f53-5005-4098-90a2-e399dcaa7398" />
 </Solution>
